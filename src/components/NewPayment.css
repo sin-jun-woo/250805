@@ -1,0 +1,65 @@
+/* 1. 'new-payment' 클래스를 가진 요소(컨테이너)에 대한 스타일입니다. */
+.new-payment {
+  /* 배경색을 연보라색 계열(#a892ee)로 지정합니다. */
+  background-color: #a892ee;
+  /* 내부 여백을 모든 방향으로 1rem(보통 16px) 줍니다. */
+  padding: 1rem;
+  /* 위아래 외부 여백은 2rem, 좌우는 auto로 설정하여 페이지 중앙에 위치시킵니다. */
+  margin: 2rem auto;
+  /* 너비를 50rem으로 고정합니다. */
+  width: 50rem;
+  /* 화면 너비가 50rem보다 작아질 경우, 최대 너비를 화면의 95%로 제한하여 잘리지 않게 합니다. */
+  max-width: 95%;
+  /* 모서리를 12px만큼 둥글게 만듭니다. */
+  border-radius: 12px;
+  /* 내부 텍스트와 인라인 요소들을 중앙 정렬합니다. */
+  text-align: center;
+  /* 은은한 그림자 효과를 추가하여 입체감을 줍니다. */
+  box-shadow: 0 1px 8px rgba(0, 0, 0, 0.25);
+}
+
+/* 2. 'new-payment' 컨테이너 내부에 있는 모든 <button> 요소에 대한 기본 스타일입니다. */
+.new-payment button {
+  /* 폰트를 부모 요소의 폰트 스타일과 동일하게 설정합니다. */
+  font: inherit;
+  /* 마우스를 올렸을 때 커서 모양을 손가락 모양으로 변경하여 클릭 가능함을 알립니다. */
+  cursor: pointer;
+  /* 버튼 내부 여백을 위아래 1rem, 좌우 2rem으로 넉넉하게 줍니다. */
+  padding: 1rem 2rem;
+  /* 테두리를 1px 두께의 진한 보라색(#40005d) 실선으로 지정합니다. */
+  border: 1px solid #40005d;
+  /* 배경색을 테두리와 동일한 진한 보라색으로 지정합니다. */
+  background-color: #40005d;
+  /* 글자색을 흰색으로 지정합니다. */
+  color: white;
+  /* 모서리를 12px만큼 둥글게 만듭니다. */
+  border-radius: 12px;
+  /* 오른쪽 외부 여백을 1rem 주어 다른 요소와의 간격을 만듭니다. */
+  margin-right: 1rem;
+}
+
+/* 3. 버튼에 마우스를 올리거나(:hover) 클릭했을 때(:active)의 스타일 변화입니다. */
+.new-payment button:hover,
+.new-payment button:active {
+  /* 배경색을 약간 더 밝은 보라색(#510674)으로 변경하여 사용자 인터랙션에 반응합니다. */
+  background-color: #510674;
+  /* 테두리 색상도 배경색과 동일하게 변경합니다. */
+  border-color: #510674;
+}
+
+/* 4. 'alternative' 클래스를 추가로 가진 버튼에 대한 스타일입니다. (예: '취소' 버튼) */
+.new-payment button.alternative {
+  /* 글자색을 매우 진한 보라색(#220131)으로 지정합니다. */
+  color: #220131;
+  /* 테두리를 투명하게 만들어 보이지 않게 합니다. */
+  border-color: transparent;
+  /* 배경색을 투명하게 만들어 기본 버튼과 시각적으로 구분합니다. */
+  background-color: transparent;
+}
+
+/* 5. 'alternative' 버튼에 마우스를 올리거나 클릭했을 때의 스타일 변화입니다. */
+.new-payment button.alternative:hover,
+.new-payment button.alternative:active {
+  /* 배경색을 매우 연한 보라색(#ddb3f8)으로 변경하여 피드백을 줍니다. */
+  background-color: #ddb3f8;
+}
